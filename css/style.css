@@ -367,32 +367,3 @@ h2 {
   }
 }
 
-/* Project links */
-
-.project-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-  margin-top: 18px;
-}
-
-.project-links .text-link {
-  display: inline-block;
-  font-weight: 600;
-  text-decoration: none;
-  transition: opacity 0.2s ease;
-}
-
-.project-links .text-link:hover {
-  opacity: 0.7;
-}
-/* Portfolio project screenshots */
-
-.project-preview {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 8px;
-  margin-bottom: 20px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-}
