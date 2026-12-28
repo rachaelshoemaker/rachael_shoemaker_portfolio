@@ -386,3 +386,13 @@ h2 {
 .project-links .text-link:hover {
   opacity: 0.7;
 }
+/* Portfolio project screenshots */
+
+.project-preview {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
